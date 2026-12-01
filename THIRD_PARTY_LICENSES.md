@@ -46,7 +46,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 | https://github.com/rust-lang/cfg-if | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-84e1bbfebd74) |
 | chrono | 0.4.45 | MIT OR Apache-2.0 | https://github.com/chronotope/chrono | [LICENSE.txt](#text-ce4a94c006fa) |
 | color_quant | 1.1.0 | MIT | https://github.com/image-rs/color_quant.git | [LICENSE](#text-a24abca538cd) |
-| cookie | 0.18.2 | MIT OR Apache-2.0 | https://github.com/SergioBenitez/cookie-rs | [LICENSE-APACHE](#text-c859d211879e), [LICENSE-MIT](#text-47c8d25246e6) |
+| cookie | 0.18.3 | MIT OR Apache-2.0 | https://github.com/SergioBenitez/cookie-rs | [LICENSE-APACHE](#text-c859d211879e), [LICENSE-MIT](#text-47c8d25246e6) |
 | crc32fast | 1.5.2 | MIT OR Apache-2.0 | https://github.com/srijs/rust-crc32fast | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-9599127e421e) |
 | crossbeam-channel | 0.5.17 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5a7d13c6710c), [LICENSE-THIRD-PARTY](#text-d10fa7c720bc) |
 | crossbeam-deque | 0.8.8 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5a7d13c6710c) |
@@ -2754,7 +2754,7 @@ SOFTWARE.
 
 ### <a id="text-c859d211879e"></a>LICENSE-APACHE
 
-Used by: cookie 0.18.2
+Used by: cookie 0.18.3
 
 ```text
 Apache License
@@ -2963,7 +2963,7 @@ limitations under the License.
 
 ### <a id="text-47c8d25246e6"></a>LICENSE-MIT
 
-Used by: cookie 0.18.2
+Used by: cookie 0.18.3
 
 ```text
 Copyright (c) 2017 Sergio Benitez

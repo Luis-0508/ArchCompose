@@ -27,11 +27,11 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | anyhow | 1.0.104 | MIT OR Apache-2.0 | https://github.com/dtolnay/anyhow | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | base64 | 0.23.1 | MIT OR Apache-2.0 | https://github.com/marshallpierce/rust-base64 | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-2ff8d9734312) |
 | bit_field | 0.10.3 | Apache-2.0/MIT | https://github.com/phil-opp/rust-bit-field | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-3e772b508808) |
-| bit-set | 0.8.0 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-set | [LICENSE-APACHE](#text-7e1b38c60796), [LICENSE-MIT](#text-4c4e6eed8b86) |
-| bit-vec | 0.8.0 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec | [LICENSE-APACHE](#text-7e1b38c60796), [LICENSE-MIT](#text-4c4e6eed8b86) |
+| bit-set | 0.11.1 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec | [LICENSE-APACHE](#text-7e1b38c60796), [LICENSE-MIT](#text-4c4e6eed8b86) |
+| bit-vec | 0.10.2 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec | [LICENSE-APACHE](#text-7e1b38c60796), [LICENSE-MIT](#text-4c4e6eed8b86) |
 | bitflags | 1.3.2 | MIT/Apache-2.0 | https://github.com/bitflags/bitflags | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
 | bitflags | 2.13.2 | MIT OR Apache-2.0 | https://github.com/bitflags/bitflags | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
-| block-buffer | 0.10.4 | MIT OR Apache-2.0 | https://github.com/RustCrypto/utils | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-5ff5253f2cb9) |
+| block-buffer | 0.12.1 | MIT OR Apache-2.0 | https://github.com/RustCrypto/utils | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-775a3e20a9af) |
 | brotli | 9.0.0 | BSD-3-Clause AND MIT | https://github.com/dropbox/rust-brotli | [LICENSE.BSD-3-Clause](#text-6c91ec82929f), [LICENSE.MIT](#text-2a57418d6b10) |
 | brotli-decompressor | 6.0.1 | BSD-3-Clause/MIT | https://github.com/dropbox/rust-brotli-decompressor | [LICENSE](#text-6c91ec82929f) |
 | bs58 | 0.5.1 | MIT/Apache-2.0 | https://github.com/Nullus157/bs58-rs | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-67047503c71f) |
@@ -40,20 +40,21 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | byteorder-lite | 0.1.0 | Unlicense OR MIT | https://github.com/image-rs/byteorder-lite | [LICENSE-MIT](#text-154c1af2b38e), [UNLICENSE](#text-ca2abdf69588) |
 | bytes | 1.12.1 | MIT | https://github.com/tokio-rs/bytes | [LICENSE](#text-51f778ffff2c) |
 | camino | 1.2.6 | MIT OR Apache-2.0 | https://github.com/camino-rs/camino | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-30fefc3a7d6a) |
-| cargo_metadata | 0.19.2 | MIT | https://github.com/oli-obk/cargo_metadata | [LICENSE-MIT](#text-30fefc3a7d6a) |
-| cargo-platform | 0.1.9 | MIT OR Apache-2.0 | https://github.com/rust-lang/cargo | [LICENSE-APACHE](#text-1bc86297d032), [LICENSE-MIT](#text-30fefc3a7d6a) |
+| cargo_metadata | 0.23.1 | MIT | https://github.com/oli-obk/cargo_metadata | [LICENSE-MIT](#text-30fefc3a7d6a) |
+| cargo-platform | 0.3.3 | MIT OR Apache-2.0 | https://github.com/rust-lang/cargo | [LICENSE-APACHE](#text-1bc86297d032), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | cfb | 0.14.0 | MIT | https://github.com/mdsteele/rust-cfb | [LICENSE](#text-3ce3e2561c6a) |
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 | https://github.com/rust-lang/cfg-if | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-84e1bbfebd74) |
 | chrono | 0.4.45 | MIT OR Apache-2.0 | https://github.com/chronotope/chrono | [LICENSE.txt](#text-ce4a94c006fa) |
 | color_quant | 1.1.0 | MIT | https://github.com/image-rs/color_quant.git | [LICENSE](#text-a24abca538cd) |
+| const-oid | 0.10.3 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-ea753cf1e3ec) |
 | cookie | 0.18.2 | MIT OR Apache-2.0 | https://github.com/SergioBenitez/cookie-rs | [LICENSE-APACHE](#text-c859d211879e), [LICENSE-MIT](#text-47c8d25246e6) |
 | crc32fast | 1.5.2 | MIT OR Apache-2.0 | https://github.com/srijs/rust-crc32fast | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-9599127e421e) |
 | crossbeam-channel | 0.5.17 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5a7d13c6710c), [LICENSE-THIRD-PARTY](#text-d10fa7c720bc) |
 | crossbeam-deque | 0.8.8 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5a7d13c6710c) |
 | crossbeam-epoch | 0.9.21 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5a7d13c6710c) |
 | crossbeam-utils | 0.8.23 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5a7d13c6710c) |
-| crypto-common | 0.1.7 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-692b1604961d) |
-| cssparser | 0.37.0 | MPL-2.0 | https://github.com/servo/rust-cssparser | [LICENSE](#text-c76f740d1521) |
+| crypto-common | 0.2.2 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-dec912e37f88) |
+| cssparser | 0.38.0 | MPL-2.0 | https://github.com/servo/rust-cssparser | [LICENSE](#text-c76f740d1521) |
 | cssparser-macros | 0.7.1 | MPL-2.0 | https://github.com/servo/rust-cssparser | [LICENSE](#text-c76f740d1521) |
 | ctor | 1.0.13 | Apache-2.0 OR MIT | https://github.com/mmastrac/linktime | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-bccaa8b6c09f) |
 | darling | 0.24.1 | MIT | https://github.com/TedDriggs/darling | [LICENSE](#text-cc8f3c8ab396) |
@@ -65,11 +66,11 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | deranged | 0.5.9 | MIT OR Apache-2.0 | https://github.com/jhpratt/deranged | [LICENSE-Apache](#text-b4839ecf405b), [LICENSE-MIT](#text-1b66e3be6894) |
 | derive_more | 2.1.1 | MIT | https://github.com/JelteF/derive_more | [LICENSE](#text-4a4d43f3f90d) |
 | derive_more-impl | 2.1.1 | MIT | https://github.com/JelteF/derive_more | [LICENSE](#text-4a4d43f3f90d) |
-| digest | 0.10.7 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-9c5127ab88e8) |
+| digest | 0.11.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-c8d7f4fd612a) |
 | dirs | 7.0.0 | MIT OR Apache-2.0 | https://codeberg.org/dirs/dirs-rs | [LICENSE-APACHE](#text-74f1c9127a52), [LICENSE-MIT](#text-f25a5b606859) |
 | dirs-sys | 0.5.0 | MIT OR Apache-2.0 | https://github.com/dirs-dev/dirs-sys-rs | [LICENSE-APACHE](#text-74f1c9127a52), [LICENSE-MIT](#text-f25a5b606859) |
 | displaydoc | 0.2.7 | MIT OR Apache-2.0 | https://github.com/yaahc/displaydoc | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-30fefc3a7d6a) |
-| dom_query | 0.28.0 | MIT | https://github.com/niklak/dom_query | [LICENSE](#text-7554701d1e74) |
+| dom_query | 0.30.0 | MIT | https://github.com/niklak/dom_query | [LICENSE](#text-7554701d1e74) |
 | dpi | 0.1.2 | Apache-2.0 AND MIT | https://github.com/rust-windowing/winit | [LICENSE](#text-6dc0e068dcf3), [LICENSE-LIBM-MIT](#text-e07664cb9e31) |
 | dtoa | 1.0.11 | MIT OR Apache-2.0 | https://github.com/dtolnay/dtoa | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | dtoa-short | 0.3.5 | MPL-2.0 | https://github.com/upsuper/dtoa-short | [LICENSE](#text-4b89d4518bd1) |
@@ -86,7 +87,6 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | fnv | 1.0.7 | Apache-2.0 / MIT | https://github.com/servo/rust-fnv | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-c48b7333c00b) |
 | foldhash | 0.2.0 | Zlib | https://github.com/orlp/foldhash | [LICENSE](#text-b1181a40b2a7) |
 | form_urlencoded | 1.2.2 | MIT OR Apache-2.0 | https://github.com/servo/rust-url | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-33ed9a8ecf55) |
-| generic-array | 0.14.7 | MIT | https://github.com/fizyk20/generic-array.git | [LICENSE](#text-ad4fcfaf8d5b) |
 | getrandom | 0.3.4 | MIT OR Apache-2.0 | https://github.com/rust-random/getrandom | [LICENSE-APACHE](#text-e7330bf53074), [LICENSE-MIT](#text-73af2019a565) |
 | gif | 0.14.2 | MIT OR Apache-2.0 | https://github.com/image-rs/image-gif | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-1b6f7ab81ae2) |
 | glob | 0.3.4 | MIT OR Apache-2.0 | https://github.com/rust-lang/glob | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
@@ -95,8 +95,9 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | hashbrown | 0.17.1 | MIT OR Apache-2.0 | https://github.com/rust-lang/hashbrown | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-ae9791f02f2b) |
 | heck | 0.5.0 | MIT OR Apache-2.0 | https://github.com/withoutboats/heck | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-033a9383ff21) |
 | hex | 0.4.3 | MIT OR Apache-2.0 | https://github.com/KokaKiwi/rust-hex | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-9dde4a6ad496) |
-| html5ever | 0.39.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-35af0fd88338) |
+| html5ever | 0.40.1 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-35af0fd88338) |
 | http | 1.5.0 | MIT OR Apache-2.0 | https://github.com/hyperium/http | [LICENSE-APACHE](#text-881c9fe2d29b), [LICENSE-MIT](#text-f47894ff9c86) |
+| hybrid-array | 0.4.15 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hybrid-array | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-a1aa15c3898d) |
 | ico | 0.6.0 | MIT | https://github.com/mdsteele/rust-ico | [LICENSE](#text-95573f040b56) |
 | icu_collections | 2.3.0 | Unicode-3.0 | https://github.com/unicode-org/icu4x | [LICENSE](#text-cde87abe221f) |
 | icu_locale_core | 2.3.0 | Unicode-3.0 | https://github.com/unicode-org/icu4x | [LICENSE](#text-cde87abe221f) |
@@ -119,8 +120,8 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | jiff-tzdb | 0.1.9 | Unlicense OR MIT | https://github.com/BurntSushi/jiff | [COPYING](#text-65314a6c9668), [LICENSE-MIT](#text-154c1af2b38e), [UNLICENSE](#text-ca2abdf69588) |
 | jiff-tzdb-platform | 0.1.3 | Unlicense OR MIT | https://github.com/BurntSushi/jiff | [COPYING](#text-65314a6c9668), [LICENSE-MIT](#text-154c1af2b38e), [UNLICENSE](#text-ca2abdf69588) |
 | jpeg-encoder | 0.6.1 | (MIT OR Apache-2.0) AND IJG | https://github.com/vstroebel/jpeg-encoder | [LICENSE-APACHE](#text-041f184d92c8), [LICENSE-MIT](#text-4d022727ea39) |
-| json-patch | 4.2.0 | MIT/Apache-2.0 | https://github.com/idubrov/json-patch | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-19328c46c44f) |
-| jsonptr | 0.7.1 | MIT OR Apache-2.0 | https://github.com/chanced/jsonptr | [LICENSE-APACHE](#text-5f89ce4ac63b), [LICENSE-MIT](#text-055a17110636) |
+| json-patch | 5.0.0 | MIT/Apache-2.0 | https://github.com/idubrov/json-patch | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-19328c46c44f) |
+| jsonptr | 0.8.2 | MIT OR Apache-2.0 | https://github.com/chanced/jsonptr | [LICENSE-APACHE](#text-5f89ce4ac63b), [LICENSE-MIT](#text-055a17110636) |
 | keyboard-types | 0.8.3 | MIT OR Apache-2.0 | https://github.com/rust-windowing/keyboard-types | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-31dbbab009f1) |
 | lebe | 0.5.3 | BSD-3-Clause | https://github.com/johannesvollmer/lebe | [LICENSE-BSD-3-Clause](#text-2ac8da4536fb) |
 | libc | 0.2.190 | MIT OR Apache-2.0 | https://github.com/rust-lang/libc | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-c96302294382) |
@@ -128,14 +129,14 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | litemap | 0.8.3 | Unicode-3.0 | https://github.com/unicode-org/icu4x | [LICENSE](#text-cde87abe221f) |
 | lock_api | 0.4.14 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-8d1f81ea4e87) |
 | log | 0.4.34 | MIT OR Apache-2.0 | https://github.com/rust-lang/log | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
-| markup5ever | 0.39.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-35af0fd88338) |
+| markup5ever | 0.40.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-35af0fd88338) |
 | memchr | 2.8.3 | Unlicense OR MIT | https://github.com/BurntSushi/memchr | [COPYING](#text-65314a6c9668), [LICENSE-MIT](#text-154c1af2b38e), [UNLICENSE](#text-ca2abdf69588) |
 | mime | 0.3.17 | MIT OR Apache-2.0 | https://github.com/hyperium/mime | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-a302dc760d97) |
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide | [LICENSE](#text-7427abc63036), [LICENSE-APACHE.md](#text-4bf96504d6e8), [LICENSE-MIT.md](#text-ac9859ce4e9a), [LICENSE-ZLIB.md](#text-eac3911cc3d4) |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide | [LICENSE](#text-7427abc63036), [LICENSE-APACHE.md](#text-4bf96504d6e8), [LICENSE-MIT.md](#text-ac9859ce4e9a), [LICENSE-ZLIB.md](#text-eac3911cc3d4) |
 | mio | 1.2.4 | MIT | https://github.com/tokio-rs/mio | [LICENSE](#text-c804065b0956) |
 | moxcms | 0.8.1 | BSD-3-Clause OR Apache-2.0 | https://github.com/awxkee/moxcms.git | [LICENSE-APACHE.md](#text-836a9c1227c6), [LICENSE.md](#text-2aa92cada643) |
-| muda | 0.20.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/muda | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-859a90323b68), [LICENSE.spdx](#text-b99f9d43803f) |
+| muda | 0.22.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/muda | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-859a90323b68), [LICENSE.spdx](#text-b99f9d43803f) |
 | new_debug_unreachable | 1.0.6 | MIT | https://github.com/mbrubeck/rust-debug-unreachable | [LICENSE-MIT](#text-42d8a095dbff) |
 | num-complex | 0.4.6 | MIT OR Apache-2.0 | https://github.com/rust-num/num-complex | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
 | num-conv | 0.2.2 | MIT OR Apache-2.0 | https://github.com/jhpratt/num-conv | [LICENSE-Apache](#text-4bf96504d6e8), [LICENSE-MIT](#text-4d83b119f786) |
@@ -147,10 +148,10 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | parking_lot_core | 0.9.12 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-8d1f81ea4e87) |
 | paste | 1.0.15 | MIT OR Apache-2.0 | https://github.com/dtolnay/paste | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | percent-encoding | 2.3.2 | MIT OR Apache-2.0 | https://github.com/servo/rust-url/ | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-7a8093fb4a93) |
-| phf | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
-| phf_generator | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
-| phf_macros | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
-| phf_shared | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
+| phf | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
+| phf_generator | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
+| phf_macros | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
+| phf_shared | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf | [LICENSE](#text-ec5d7c323662) |
 | photocraft-algo | 0.9.0 | MIT OR Apache-2.0 | https://github.com/storytold/photocraft/tree/c699e3cda69f4852b43c0b191ab0091aaeff9d6a | [LICENSE-APACHE](#text-4bf96504d6e8), [LICENSE-MIT](#text-6a68f0bf5e0c), [NOTICE](#text-8c3a87c32b37) |
 | photocraft-cms | 0.9.0 | MIT OR Apache-2.0 | https://github.com/storytold/photocraft/tree/c699e3cda69f4852b43c0b191ab0091aaeff9d6a | [LICENSE-APACHE](#text-4bf96504d6e8), [LICENSE-MIT](#text-6a68f0bf5e0c), [NOTICE](#text-8c3a87c32b37) |
 | photocraft-codecs | 0.9.0 | MIT OR Apache-2.0 | https://github.com/storytold/photocraft/tree/c699e3cda69f4852b43c0b191ab0091aaeff9d6a | [LICENSE-APACHE](#text-4bf96504d6e8), [LICENSE-MIT](#text-6a68f0bf5e0c), [NOTICE](#text-8c3a87c32b37) |
@@ -185,7 +186,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | regex | 1.13.1 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
 | regex-automata | 0.4.18 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
 | regex-syntax | 0.8.11 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-14435fbcd271) |
-| rfd | 0.17.2 | MIT | https://github.com/PolyMeilex/rfd | [LICENSE](#text-1a6dd9555214) |
+| rfd | 0.18.0 | MIT | https://github.com/PolyMeilex/rfd | [LICENSE](#text-1a6dd9555214) |
 | rustc-hash | 2.1.3 | Apache-2.0 OR MIT | https://github.com/rust-lang/rustc-hash | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | rustfft | 6.4.1 | MIT OR Apache-2.0 | https://github.com/ejmahler/RustFFT | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-c79d4b24c568) |
 | same-file | 1.0.6 | Unlicense/MIT | https://github.com/BurntSushi/same-file | [COPYING](#text-65314a6c9668), [LICENSE-MIT](#text-739620ea44ad), [UNLICENSE](#text-ca2abdf69588) |
@@ -194,7 +195,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | schemars | 1.2.3 | MIT | https://github.com/GREsau/schemars | [LICENSE](#text-1ddb39b2b497) |
 | schemars_derive | 0.8.22 | MIT | https://github.com/GREsau/schemars | [LICENSE](#text-1ddb39b2b497) |
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 | https://github.com/bluss/scopeguard | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-1a6aa2616e74) |
-| selectors | 0.38.0 | MPL-2.0 | https://github.com/servo/stylo | Declared in package metadata |
+| selectors | 0.41.0 | MPL-2.0 | https://github.com/servo/stylo | Declared in package metadata |
 | semver | 1.0.28 | MIT OR Apache-2.0 | https://github.com/dtolnay/semver | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | serde | 1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | serde_core | 1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
@@ -208,28 +209,28 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | serde-untagged | 0.1.9 | MIT OR Apache-2.0 | https://github.com/dtolnay/serde-untagged | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | serialize-to-javascript | 0.1.2 | MIT OR Apache-2.0 | https://github.com/chippers/serialize-to-javascript | [LICENSE-APACHE](#text-283ea6cc2997), [LICENSE-MIT](#text-777eb7417541) |
 | serialize-to-javascript-impl | 0.1.2 | MIT OR Apache-2.0 | https://github.com/chippers/serialize-to-javascript | [LICENSE-APACHE](#text-283ea6cc2997), [LICENSE-MIT](#text-777eb7417541) |
-| servo_arc | 0.4.3 | MIT OR Apache-2.0 | https://github.com/servo/stylo | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-30fefc3a7d6a) |
-| sha2 | 0.10.9 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-4031faf6212e) |
+| servo_arc | 0.5.0 | MIT OR Apache-2.0 | https://github.com/servo/stylo | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-30fefc3a7d6a) |
+| sha2 | 0.11.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes | [LICENSE-APACHE](#text-e8541ea93f02), [LICENSE-MIT](#text-535a6aa345e8) |
 | simd-adler32 | 0.3.10 | MIT | https://github.com/mcountryman/simd-adler32 | [LICENSE.md](#text-627eff66d6c4) |
 | siphasher | 1.0.4 | MIT OR Apache-2.0 | https://github.com/jedisct1/rust-siphash | [COPYING](#text-24e26e8fb783), [LICENSE-APACHE](#text-283ea6cc2997), [LICENSE-MIT](#text-21a2121221d2) |
 | smallvec | 1.16.3 | MIT OR Apache-2.0 | https://github.com/servo/rust-smallvec | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-7f194ae45c25) |
 | softbuffer | 0.4.8 | MIT OR Apache-2.0 | https://github.com/rust-windowing/softbuffer | [LICENSE-APACHE](#text-1fc3bc7f4a1b), [LICENSE-MIT](#text-f8babf2965a4) |
 | stable_deref_trait | 1.2.1 | MIT OR Apache-2.0 | https://github.com/storyyeller/stable_deref_trait | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-5e05b024f653) |
 | strength_reduce | 0.2.4 | MIT OR Apache-2.0 | http://github.com/ejmahler/strength_reduce | [LICENSE-APACHE](#text-6dc0e068dcf3), [LICENSE-MIT](#text-c79d4b24c568) |
-| string_cache | 0.9.0 | MIT OR Apache-2.0 | https://github.com/servo/string-cache | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-3bfacc197ff2) |
+| string_cache | 0.11.0 | MIT OR Apache-2.0 | https://github.com/servo/string-cache | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-3bfacc197ff2) |
 | strsim | 0.11.1 | MIT | https://github.com/rapidfuzz/strsim-rs | [LICENSE](#text-8fd8980cab89) |
 | syn | 2.0.119 | MIT OR Apache-2.0 | https://github.com/dtolnay/syn | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | syn | 3.0.9 | MIT OR Apache-2.0 | https://github.com/dtolnay/syn | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | synstructure | 0.14.0 | MIT | https://github.com/mystor/synstructure | [LICENSE](#text-3a036676ec8c) |
-| tao | 0.37.1 | Apache-2.0 | https://github.com/tauri-apps/tao | [LICENSE](#text-6dc0e068dcf3), [LICENSE.spdx](#text-28694f36acab) |
-| tauri | 2.12.5 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
-| tauri-codegen | 2.7.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
-| tauri-macros | 2.7.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
-| tauri-plugin-dialog | 2.8.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace | [LICENSE.spdx](#text-eb8a6c846304), [LICENSE_APACHE-2.0](#text-4bf96504d6e8), [LICENSE_MIT](#text-89ff9689dcf9) |
-| tauri-plugin-fs | 2.7.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace | [LICENSE.spdx](#text-eb8a6c846304), [LICENSE_APACHE-2.0](#text-4bf96504d6e8), [LICENSE_MIT](#text-89ff9689dcf9) |
-| tauri-runtime | 2.12.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
-| tauri-runtime-wry | 2.12.3 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
-| tauri-utils | 2.10.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
+| tao | 0.38.0 | Apache-2.0 | https://github.com/tauri-apps/tao | [LICENSE](#text-6dc0e068dcf3), [LICENSE.spdx](#text-28694f36acab) |
+| tauri | 2.13.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
+| tauri-codegen | 2.8.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
+| tauri-macros | 2.8.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
+| tauri-plugin-dialog | 2.9.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace | [LICENSE.spdx](#text-eb8a6c846304), [LICENSE_APACHE-2.0](#text-4bf96504d6e8), [LICENSE_MIT](#text-89ff9689dcf9) |
+| tauri-plugin-fs | 2.8.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace | [LICENSE.spdx](#text-eb8a6c846304), [LICENSE_APACHE-2.0](#text-4bf96504d6e8), [LICENSE_MIT](#text-89ff9689dcf9) |
+| tauri-runtime | 2.13.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
+| tauri-runtime-wry | 2.13.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
+| tauri-utils | 2.11.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9) |
 | tendril | 0.5.1 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-dfa7fbad0178) |
 | thiserror | 2.0.21 | MIT OR Apache-2.0 | https://github.com/dtolnay/thiserror | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | thiserror-impl | 2.0.21 | MIT OR Apache-2.0 | https://github.com/dtolnay/thiserror | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
@@ -247,7 +248,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | tracing | 0.1.44 | MIT | https://github.com/tokio-rs/tracing | [LICENSE](#text-c1e08ee9a728) |
 | tracing-core | 0.1.36 | MIT | https://github.com/tokio-rs/tracing | [LICENSE](#text-c1e08ee9a728) |
 | transpose | 0.2.3 | MIT OR Apache-2.0 | https://github.com/ejmahler/transpose | [LICENSE-APACHE](#text-007aec259989), [LICENSE-MIT](#text-3e9dd76b7180) |
-| tray-icon | 0.25.1 | MIT OR Apache-2.0 | https://github.com/tauri-apps/tray-icon | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-859a90323b68), [LICENSE.spdx](#text-6c1e5d0ccf5e) |
+| tray-icon | 0.27.0 | MIT OR Apache-2.0 | https://github.com/tauri-apps/tray-icon | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-859a90323b68), [LICENSE.spdx](#text-6c1e5d0ccf5e) |
 | typeid | 1.0.3 | MIT OR Apache-2.0 | https://github.com/dtolnay/typeid | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a) |
 | typenum | 1.20.1 | MIT OR Apache-2.0 | https://github.com/paholg/typenum | [LICENSE](#text-db11fec99467), [LICENSE-APACHE](#text-65dc2a869ff7), [LICENSE-MIT](#text-87ebb37988ef) |
 | unicode-ident | 1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 | https://github.com/dtolnay/unicode-ident | [LICENSE-APACHE](#text-85ad950cce87), [LICENSE-MIT](#text-30fefc3a7d6a), [LICENSE-UNICODE](#text-361d79129578) |
@@ -257,7 +258,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | utf8_iter | 1.0.4 | Apache-2.0 OR MIT | https://github.com/hsivonen/utf8_iter | [COPYRIGHT](#text-76c0e37c107d), [LICENSE-APACHE](#text-283ea6cc2997), [LICENSE-MIT](#text-7dc2f6402447) |
 | uuid | 1.28.0 | Apache-2.0 OR MIT | https://github.com/uuid-rs/uuid | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-11cd7e6caed4) |
 | walkdir | 2.5.0 | Unlicense/MIT | https://github.com/BurntSushi/walkdir | [COPYING](#text-65314a6c9668), [LICENSE-MIT](#text-154c1af2b38e), [UNLICENSE](#text-ca2abdf69588) |
-| web_atoms | 0.2.6 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-35af0fd88338) |
+| web_atoms | 0.3.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-35af0fd88338) |
 | web-time | 1.1.0 | MIT OR Apache-2.0 | https://github.com/daxpedda/web-time | [LICENSE-APACHE](#text-b7bb0c98ad20), [LICENSE-MIT](#text-32ae0b6c9e4c) |
 | webview2-com | 0.39.1 | MIT | https://github.com/wravery/webview2-rs | Declared in package metadata |
 | webview2-com-macros | 0.8.1 | MIT | https://github.com/wravery/webview2-rs | Declared in package metadata |
@@ -280,7 +281,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 | windows-version | 0.1.7 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs | [license-apache-2.0](#text-783829b43aac), [license-mit](#text-ff82c90f8494) |
 | winnow | 1.0.4 | MIT | https://github.com/winnow-rs/winnow | [LICENSE-MIT](#text-8793aa4141de) |
 | writeable | 0.6.4 | Unicode-3.0 | https://github.com/unicode-org/icu4x | [LICENSE](#text-cde87abe221f) |
-| wry | 0.57.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/wry | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-86eb6a41ef64), [LICENSE.spdx](#text-26235c41e314) |
+| wry | 0.58.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/wry | [LICENSE-APACHE](#text-954f335b8baf), [LICENSE-MIT](#text-86eb6a41ef64), [LICENSE.spdx](#text-26235c41e314) |
 | yoke | 0.8.3 | Unicode-3.0 | https://github.com/unicode-org/icu4x | [LICENSE](#text-cde87abe221f) |
 | yoke-derive | 0.8.4 | Unicode-3.0 | https://github.com/unicode-org/icu4x | [LICENSE](#text-cde87abe221f) |
 | zerocopy | 0.8.63 | BSD-2-Clause OR Apache-2.0 OR MIT | https://github.com/google/zerocopy | [LICENSE-APACHE](#text-98ed0ad9db8a), [LICENSE-BSD](#text-47248d1ec833), [LICENSE-MIT](#text-a03d4daa4f46) |
@@ -400,7 +401,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ### <a id="text-4bf96504d6e8"></a>LICENSE-APACHE-2.0
 
-Used by: @tauri-apps/api 2.12.4, fdeflate 0.3.7, half 2.7.1, image 0.25.10, image-webp 0.2.4, miniz_oxide 0.8.9, miniz_oxide 0.9.1, num-conv 0.2.2, photocraft-algo 0.9.0, photocraft-cms 0.9.0, photocraft-codecs 0.9.0, photocraft-color 0.9.0, photocraft-compose 0.9.0, photocraft-doc 0.9.0, photocraft-geom 0.9.0, photocraft-psd 0.9.0, photocraft-raster 0.9.0, photocraft-vector 0.9.0, pin-project-lite 0.2.17, raw-window-handle 0.6.2, tauri 2.12.5, tauri-codegen 2.7.4, tauri-macros 2.7.4, tauri-plugin-dialog 2.8.4, tauri-plugin-fs 2.7.1, tauri-runtime 2.12.2, tauri-runtime-wry 2.12.3, tauri-utils 2.10.2, time 0.3.55, time-core 0.1.9, time-macros 0.2.32
+Used by: @tauri-apps/api 2.12.4, fdeflate 0.3.7, half 2.7.1, image 0.25.10, image-webp 0.2.4, miniz_oxide 0.8.9, miniz_oxide 0.9.1, num-conv 0.2.2, photocraft-algo 0.9.0, photocraft-cms 0.9.0, photocraft-codecs 0.9.0, photocraft-color 0.9.0, photocraft-compose 0.9.0, photocraft-doc 0.9.0, photocraft-geom 0.9.0, photocraft-psd 0.9.0, photocraft-raster 0.9.0, photocraft-vector 0.9.0, pin-project-lite 0.2.17, raw-window-handle 0.6.2, tauri 2.13.0, tauri-codegen 2.8.0, tauri-macros 2.8.0, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0, tauri-runtime 2.13.0, tauri-runtime-wry 2.13.0, tauri-utils 2.11.0, time 0.3.55, time-core 0.1.9, time-macros 0.2.32
 
 ```text
 Apache License
@@ -583,7 +584,7 @@ Apache License
 
 ### <a id="text-89ff9689dcf9"></a>LICENSE-MIT
 
-Used by: @tauri-apps/api 2.12.4, tauri 2.12.5, tauri-codegen 2.7.4, tauri-macros 2.7.4, tauri-plugin-dialog 2.8.4, tauri-plugin-fs 2.7.1, tauri-runtime 2.12.2, tauri-runtime-wry 2.12.3, tauri-utils 2.10.2
+Used by: @tauri-apps/api 2.12.4, tauri 2.13.0, tauri-codegen 2.8.0, tauri-macros 2.8.0, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0, tauri-runtime 2.13.0, tauri-runtime-wry 2.13.0, tauri-utils 2.11.0
 
 ```text
 MIT License
@@ -638,7 +639,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 ### <a id="text-eb8a6c846304"></a>LICENSE.spdx
 
-Used by: @tauri-apps/plugin-dialog 2.8.4, tauri-plugin-dialog 2.8.4, tauri-plugin-fs 2.7.1
+Used by: @tauri-apps/plugin-dialog 2.8.4, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0
 
 ```text
 SPDXVersion: SPDX-2.1
@@ -740,7 +741,7 @@ OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ### <a id="text-1bc86297d032"></a>LICENSE-APACHE
 
-Used by: adler2 2.0.1, cargo-platform 0.1.9
+Used by: adler2 2.0.1, cargo-platform 0.3.3
 
 ```text
 Apache License
@@ -948,7 +949,7 @@ limitations under the License.
 
 ### <a id="text-30fefc3a7d6a"></a>LICENSE-MIT
 
-Used by: adler2 2.0.1, anyhow 1.0.104, camino 1.2.6, cargo_metadata 0.19.2, cargo-platform 0.1.9, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.10, fastrand 2.5.0, itoa 1.0.18, once_cell 1.21.4, paste 1.0.15, pin-project-lite 0.2.17, proc-macro2 1.0.107, quote 1.0.47, ref-cast 1.0.27, ref-cast-impl 1.0.27, rustc-hash 2.1.3, semver 1.0.28, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.154, serde_repr 0.1.21, serde-untagged 0.1.9, servo_arc 0.4.3, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
+Used by: adler2 2.0.1, anyhow 1.0.104, camino 1.2.6, cargo_metadata 0.23.1, cargo-platform 0.3.3, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.10, fastrand 2.5.0, itoa 1.0.18, once_cell 1.21.4, paste 1.0.15, pin-project-lite 0.2.17, proc-macro2 1.0.107, quote 1.0.47, ref-cast 1.0.27, ref-cast-impl 1.0.27, rustc-hash 2.1.3, semver 1.0.28, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.154, serde_repr 0.1.21, serde-untagged 0.1.9, servo_arc 0.5.0, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
 
 ```text
 Permission is hereby granted, free of charge, to any
@@ -1249,7 +1250,7 @@ END OF TERMS AND CONDITIONS
 
 ### <a id="text-954f335b8baf"></a>LICENSE-APACHE
 
-Used by: base64 0.23.1, bitflags 1.3.2, bitflags 2.13.2, bs58 0.5.1, camino 1.2.6, cfg-if 1.0.5, crossbeam-channel 0.5.17, crossbeam-deque 0.8.8, crossbeam-epoch 0.9.21, crossbeam-utils 0.8.23, displaydoc 0.2.7, either 1.19.0, equivalent 1.0.3, fastrand 2.5.0, flate2 1.1.10, fnv 1.0.7, form_urlencoded 1.2.2, gif 0.14.2, glob 0.3.4, hashbrown 0.12.3, hashbrown 0.17.1, heck 0.5.0, html5ever 0.39.0, idna 1.1.0, idna_adapter 1.2.2, indexmap 1.9.3, indexmap 2.14.2, keyboard-types 0.8.3, lock_api 0.4.14, log 0.4.34, markup5ever 0.39.0, mime 0.3.17, muda 0.20.0, num-complex 0.4.6, num-integer 0.1.47, num-traits 0.2.19, once_cell 1.21.4, parking_lot 0.12.5, parking_lot_core 0.9.12, percent-encoding 2.3.2, png 0.18.1, primal-check 0.3.4, rayon 1.12.0, rayon-core 1.13.0, regex 1.13.1, regex-automata 0.4.18, regex-syntax 0.8.11, scopeguard 1.2.0, serde_with 3.24.0, serde_with_macros 3.24.0, servo_arc 0.4.3, smallvec 1.16.3, stable_deref_trait 1.2.1, string_cache 0.9.0, tendril 0.5.1, tray-icon 0.25.1, unicode-segmentation 1.13.3, url 2.5.8, uuid 1.28.0, web_atoms 0.2.6, weezl 0.1.12, window-vibrancy 0.8.1, wry 0.57.0
+Used by: base64 0.23.1, bitflags 1.3.2, bitflags 2.13.2, bs58 0.5.1, camino 1.2.6, cfg-if 1.0.5, crossbeam-channel 0.5.17, crossbeam-deque 0.8.8, crossbeam-epoch 0.9.21, crossbeam-utils 0.8.23, displaydoc 0.2.7, either 1.19.0, equivalent 1.0.3, fastrand 2.5.0, flate2 1.1.10, fnv 1.0.7, form_urlencoded 1.2.2, gif 0.14.2, glob 0.3.4, hashbrown 0.12.3, hashbrown 0.17.1, heck 0.5.0, html5ever 0.40.1, idna 1.1.0, idna_adapter 1.2.2, indexmap 1.9.3, indexmap 2.14.2, keyboard-types 0.8.3, lock_api 0.4.14, log 0.4.34, markup5ever 0.40.0, mime 0.3.17, muda 0.22.1, num-complex 0.4.6, num-integer 0.1.47, num-traits 0.2.19, once_cell 1.21.4, parking_lot 0.12.5, parking_lot_core 0.9.12, percent-encoding 2.3.2, png 0.18.1, primal-check 0.3.4, rayon 1.12.0, rayon-core 1.13.0, regex 1.13.1, regex-automata 0.4.18, regex-syntax 0.8.11, scopeguard 1.2.0, serde_with 3.24.0, serde_with_macros 3.24.0, servo_arc 0.5.0, smallvec 1.16.3, stable_deref_trait 1.2.1, string_cache 0.11.0, tendril 0.5.1, tray-icon 0.27.0, unicode-segmentation 1.13.3, url 2.5.8, uuid 1.28.0, web_atoms 0.3.0, weezl 0.1.12, window-vibrancy 0.8.1, wry 0.58.2
 
 ```text
 Apache License
@@ -1485,7 +1486,7 @@ THE SOFTWARE.
 
 ### <a id="text-6dc0e068dcf3"></a>LICENSE-APACHE
 
-Used by: bit_field 0.10.3, crc32fast 1.5.2, ctor 1.0.13, dpi 0.1.2, hex 0.4.3, json-patch 4.2.0, quick-error 2.0.1, rustfft 6.4.1, strength_reduce 0.2.4, tao 0.37.1
+Used by: bit_field 0.10.3, crc32fast 1.5.2, ctor 1.0.13, dpi 0.1.2, hex 0.4.3, json-patch 5.0.0, quick-error 2.0.1, rustfft 6.4.1, strength_reduce 0.2.4, tao 0.38.0
 
 ```text
 Apache License
@@ -1721,7 +1722,7 @@ SOFTWARE.
 
 ### <a id="text-7e1b38c60796"></a>LICENSE-APACHE
 
-Used by: bit-set 0.8.0, bit-vec 0.8.0, defmt 1.1.1, defmt-macros 1.1.1, qoi 0.4.1
+Used by: bit-set 0.11.1, bit-vec 0.10.2, defmt 1.1.1, defmt-macros 1.1.1, qoi 0.4.1
 
 ```text
 Apache License
@@ -1929,7 +1930,7 @@ limitations under the License.
 
 ### <a id="text-4c4e6eed8b86"></a>LICENSE-MIT
 
-Used by: bit-set 0.8.0, bit-vec 0.8.0
+Used by: bit-set 0.11.1, bit-vec 0.10.2
 
 ```text
 Copyright (c) 2023 The Rust Project Developers
@@ -1993,7 +1994,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### <a id="text-e8541ea93f02"></a>LICENSE-APACHE
 
-Used by: block-buffer 0.10.4, crypto-common 0.1.7, digest 0.10.7, sha2 0.10.9
+Used by: block-buffer 0.12.1, const-oid 0.10.3, crypto-common 0.2.2, digest 0.11.3, hybrid-array 0.4.15, sha2 0.11.3
 
 ```text
 Apache License
@@ -2199,12 +2200,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### <a id="text-5ff5253f2cb9"></a>LICENSE-MIT
+### <a id="text-775a3e20a9af"></a>LICENSE-MIT
 
-Used by: block-buffer 0.10.4
+Used by: block-buffer 0.12.1
 
 ```text
-Copyright (c) 2018-2019 The RustCrypto Project Developers
+Copyright (c) 2018-2025 The RustCrypto Project Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -2750,6 +2751,38 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
+
+### <a id="text-ea753cf1e3ec"></a>LICENSE-MIT
+
+Used by: const-oid 0.10.3
+
+```text
+Copyright (c) 2020-2026 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 ```
 
 ### <a id="text-c859d211879e"></a>LICENSE-APACHE
@@ -3656,12 +3689,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### <a id="text-692b1604961d"></a>LICENSE-MIT
+### <a id="text-dec912e37f88"></a>LICENSE-MIT
 
-Used by: crypto-common 0.1.7
+Used by: crypto-common 0.2.2
 
 ```text
-Copyright (c) 2021 RustCrypto Developers
+Copyright (c) 2021-2026 RustCrypto Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -3690,7 +3723,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### <a id="text-c76f740d1521"></a>LICENSE
 
-Used by: cssparser 0.37.0, cssparser-macros 0.7.1
+Used by: cssparser 0.38.0, cssparser-macros 0.7.1
 
 ```text
 Mozilla Public License Version 2.0
@@ -4402,11 +4435,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### <a id="text-9c5127ab88e8"></a>LICENSE-MIT
+### <a id="text-c8d7f4fd612a"></a>LICENSE-MIT
 
-Used by: digest 0.10.7
+Used by: digest 0.11.3
 
 ```text
+Copyright (c) 2017-2025 RustCrypto Developers
 Copyright (c) 2017 Artyom Pavlov
 
 Permission is hereby granted, free of charge, to any
@@ -4643,7 +4677,7 @@ SOFTWARE.
 
 ### <a id="text-7554701d1e74"></a>LICENSE
 
-Used by: dom_query 0.28.0
+Used by: dom_query 0.30.0
 
 ```text
 MIT License
@@ -5513,34 +5547,6 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### <a id="text-ad4fcfaf8d5b"></a>LICENSE
-
-Used by: generic-array 0.14.7
-
-```text
-The MIT License (MIT)
-
-Copyright (c) 2015 Bartłomiej Kamiński
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
 ### <a id="text-e7330bf53074"></a>LICENSE-APACHE
 
 Used by: getrandom 0.3.4
@@ -5929,7 +5935,7 @@ SOFTWARE.
 
 ### <a id="text-35af0fd88338"></a>LICENSE-MIT
 
-Used by: html5ever 0.39.0, markup5ever 0.39.0, web_atoms 0.2.6
+Used by: html5ever 0.40.1, markup5ever 0.40.0, web_atoms 0.3.0
 
 ```text
 Copyright (c) 2014 The html5ever Project Developers
@@ -6173,6 +6179,38 @@ Used by: http 1.5.0
 
 ```text
 Copyright (c) 2017 http-rs authors
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+```
+
+### <a id="text-a1aa15c3898d"></a>LICENSE-MIT
+
+Used by: hybrid-array 0.4.15
+
+```text
+Copyright (c) 2022-2026 The RustCrypto Project Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -6646,7 +6684,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### <a id="text-19328c46c44f"></a>LICENSE-MIT
 
-Used by: json-patch 4.2.0
+Used by: json-patch 5.0.0
 
 ```text
 MIT License
@@ -6674,7 +6712,7 @@ SOFTWARE.
 
 ### <a id="text-5f89ce4ac63b"></a>LICENSE-APACHE
 
-Used by: jsonptr 0.7.1
+Used by: jsonptr 0.8.2
 
 ```text
 Apache License
@@ -6882,7 +6920,7 @@ limitations under the License.
 
 ### <a id="text-055a17110636"></a>LICENSE-MIT
 
-Used by: jsonptr 0.7.1
+Used by: jsonptr 0.8.2
 
 ```text
 MIT License
@@ -7675,7 +7713,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### <a id="text-859a90323b68"></a>LICENSE-MIT
 
-Used by: muda 0.20.0, tray-icon 0.25.1
+Used by: muda 0.22.1, tray-icon 0.27.0
 
 ```text
 MIT License
@@ -7703,7 +7741,7 @@ SOFTWARE.
 
 ### <a id="text-b99f9d43803f"></a>LICENSE.spdx
 
-Used by: muda 0.20.0
+Used by: muda 0.22.1
 
 ```text
 SPDXVersion: SPDX-2.1
@@ -8167,7 +8205,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 ### <a id="text-ec5d7c323662"></a>LICENSE
 
-Used by: phf 0.13.1, phf_generator 0.13.1, phf_macros 0.13.1, phf_shared 0.13.1
+Used by: phf 0.14.0, phf_generator 0.14.0, phf_macros 0.14.0, phf_shared 0.14.0
 
 ```text
 The MIT License (MIT)
@@ -8826,7 +8864,7 @@ SOFTWARE.
 
 ### <a id="text-1a6dd9555214"></a>LICENSE
 
-Used by: rfd 0.17.2
+Used by: rfd 0.18.0
 
 ```text
 MIT License
@@ -9436,14 +9474,15 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### <a id="text-4031faf6212e"></a>LICENSE-MIT
+### <a id="text-535a6aa345e8"></a>LICENSE-MIT
 
-Used by: sha2 0.10.9
+Used by: sha2 0.11.3
 
 ```text
-Copyright (c) 2006-2009 Graydon Hoare
-Copyright (c) 2009-2013 Mozilla Foundation
+Copyright (c) 2016-2026 The RustCrypto Project Developers
 Copyright (c) 2016 Artyom Pavlov
+Copyright (c) 2009-2013 Mozilla Foundation
+Copyright (c) 2006-2009 Graydon Hoare
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -9836,7 +9875,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### <a id="text-3bfacc197ff2"></a>LICENSE-MIT
 
-Used by: string_cache 0.9.0
+Used by: string_cache 0.11.0
 
 ```text
 Copyright (c) 2012-2013 Mozilla Foundation
@@ -9912,7 +9951,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ### <a id="text-28694f36acab"></a>LICENSE.spdx
 
-Used by: tao 0.37.1
+Used by: tao 0.38.0
 
 ```text
 SPDXVersion: SPDX-2.1
@@ -10323,7 +10362,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### <a id="text-6c1e5d0ccf5e"></a>LICENSE.spdx
 
-Used by: tray-icon 0.25.1
+Used by: tray-icon 0.27.0
 
 ```text
 SPDXVersion: SPDX-2.1
@@ -11374,7 +11413,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### <a id="text-86eb6a41ef64"></a>LICENSE-MIT
 
-Used by: wry 0.57.0
+Used by: wry 0.58.2
 
 ```text
 MIT License
@@ -11402,7 +11441,7 @@ SOFTWARE.
 
 ### <a id="text-26235c41e314"></a>LICENSE.spdx
 
-Used by: wry 0.57.0
+Used by: wry 0.58.2
 
 ```text
 SPDXVersion: SPDX-2.1

@@ -71,7 +71,7 @@ actions (press `?` in the app). Drop image files on the window to import them.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/drawings.webp" alt="Drawings workspace with a ground floor plan on an A1 sheet, annotated with a red circle, a line and a room label, and the drawing tools"></td>
+    <td width="50%"><img src="docs/screenshots/drawings.webp" alt="Drawings workspace with a ground floor plan on an A1 sheet, annotated with a red circle, a line and a review note, and the drawing tools"></td>
     <td width="50%"><img src="docs/screenshots/boards.webp" alt="Boards workspace with an A1 board holding a title, a render and a plan, and the submission check"></td>
   </tr>
   <tr>

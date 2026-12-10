@@ -71,12 +71,12 @@
   },
   {
     "name": "bit-set",
-    "version": "0.8.0",
+    "version": "0.11.1",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "bit-vec",
-    "version": "0.8.0",
+    "version": "0.10.2",
     "license": "Apache-2.0 OR MIT"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
     "name": "block-buffer",
-    "version": "0.10.4",
+    "version": "0.12.1",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -136,12 +136,12 @@
   },
   {
     "name": "cargo_metadata",
-    "version": "0.19.2",
+    "version": "0.23.1",
     "license": "MIT"
   },
   {
     "name": "cargo-platform",
-    "version": "0.1.9",
+    "version": "0.3.3",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -163,6 +163,11 @@
     "name": "color_quant",
     "version": "1.1.0",
     "license": "MIT"
+  },
+  {
+    "name": "const-oid",
+    "version": "0.10.3",
+    "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "cookie",
@@ -196,12 +201,12 @@
   },
   {
     "name": "crypto-common",
-    "version": "0.1.7",
+    "version": "0.2.2",
     "license": "MIT OR Apache-2.0"
   },
   {
     "name": "cssparser",
-    "version": "0.37.0",
+    "version": "0.38.0",
     "license": "MPL-2.0"
   },
   {
@@ -261,7 +266,7 @@
   },
   {
     "name": "digest",
-    "version": "0.10.7",
+    "version": "0.11.3",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -281,7 +286,7 @@
   },
   {
     "name": "dom_query",
-    "version": "0.28.0",
+    "version": "0.30.0",
     "license": "MIT"
   },
   {
@@ -365,11 +370,6 @@
     "license": "MIT OR Apache-2.0"
   },
   {
-    "name": "generic-array",
-    "version": "0.14.7",
-    "license": "MIT"
-  },
-  {
     "name": "getrandom",
     "version": "0.3.4",
     "license": "MIT OR Apache-2.0"
@@ -411,12 +411,17 @@
   },
   {
     "name": "html5ever",
-    "version": "0.39.0",
+    "version": "0.40.1",
     "license": "MIT OR Apache-2.0"
   },
   {
     "name": "http",
     "version": "1.5.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "hybrid-array",
+    "version": "0.4.15",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -531,12 +536,12 @@
   },
   {
     "name": "json-patch",
-    "version": "4.2.0",
+    "version": "5.0.0",
     "license": "MIT/Apache-2.0"
   },
   {
     "name": "jsonptr",
-    "version": "0.7.1",
+    "version": "0.8.2",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -576,7 +581,7 @@
   },
   {
     "name": "markup5ever",
-    "version": "0.39.0",
+    "version": "0.40.0",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -611,7 +616,7 @@
   },
   {
     "name": "muda",
-    "version": "0.20.0",
+    "version": "0.22.1",
     "license": "Apache-2.0 OR MIT"
   },
   {
@@ -671,22 +676,22 @@
   },
   {
     "name": "phf",
-    "version": "0.13.1",
+    "version": "0.14.0",
     "license": "MIT"
   },
   {
     "name": "phf_generator",
-    "version": "0.13.1",
+    "version": "0.14.0",
     "license": "MIT"
   },
   {
     "name": "phf_macros",
-    "version": "0.13.1",
+    "version": "0.14.0",
     "license": "MIT"
   },
   {
     "name": "phf_shared",
-    "version": "0.13.1",
+    "version": "0.14.0",
     "license": "MIT"
   },
   {
@@ -861,7 +866,7 @@
   },
   {
     "name": "rfd",
-    "version": "0.17.2",
+    "version": "0.18.0",
     "license": "MIT"
   },
   {
@@ -906,7 +911,7 @@
   },
   {
     "name": "selectors",
-    "version": "0.38.0",
+    "version": "0.41.0",
     "license": "MPL-2.0"
   },
   {
@@ -976,12 +981,12 @@
   },
   {
     "name": "servo_arc",
-    "version": "0.4.3",
+    "version": "0.5.0",
     "license": "MIT OR Apache-2.0"
   },
   {
     "name": "sha2",
-    "version": "0.10.9",
+    "version": "0.11.3",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -1016,7 +1021,7 @@
   },
   {
     "name": "string_cache",
-    "version": "0.9.0",
+    "version": "0.11.0",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -1041,47 +1046,47 @@
   },
   {
     "name": "tao",
-    "version": "0.37.1",
+    "version": "0.38.0",
     "license": "Apache-2.0"
   },
   {
     "name": "tauri",
-    "version": "2.12.5",
+    "version": "2.13.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-codegen",
-    "version": "2.7.4",
+    "version": "2.8.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-macros",
-    "version": "2.7.4",
+    "version": "2.8.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-plugin-dialog",
-    "version": "2.8.4",
+    "version": "2.9.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-plugin-fs",
-    "version": "2.7.1",
+    "version": "2.8.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-runtime",
-    "version": "2.12.2",
+    "version": "2.13.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-runtime-wry",
-    "version": "2.12.3",
+    "version": "2.13.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
     "name": "tauri-utils",
-    "version": "2.10.2",
+    "version": "2.11.0",
     "license": "Apache-2.0 OR MIT"
   },
   {
@@ -1171,7 +1176,7 @@
   },
   {
     "name": "tray-icon",
-    "version": "0.25.1",
+    "version": "0.27.0",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -1221,7 +1226,7 @@
   },
   {
     "name": "web_atoms",
-    "version": "0.2.6",
+    "version": "0.3.0",
     "license": "MIT OR Apache-2.0"
   },
   {
@@ -1336,7 +1341,7 @@
   },
   {
     "name": "wry",
-    "version": "0.57.0",
+    "version": "0.58.2",
     "license": "Apache-2.0 OR MIT"
   },
   {

@@ -1,6 +1,5 @@
 import { writeFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
-import { chooseImages } from "./fixtures";
 
 /**
  * Renders the documentation screenshots in docs/screenshots as WebP. Skipped unless
@@ -11,6 +10,13 @@ import { chooseImages } from "./fixtures";
 test.skip(!process.env.SCREENSHOTS, "Set SCREENSHOTS=1 to regenerate documentation screenshots.");
 
 const OUT = "docs/screenshots";
+const ASSETS = "e2e/demo-assets";
+
+/** Clicks `trigger` and answers the file chooser with demo assets from disk. */
+async function chooseAssets(page: Page, trigger: () => Promise<void>, names: string[]) {
+  const [chooser] = await Promise.all([page.waitForEvent("filechooser"), trigger()]);
+  await chooser.setFiles(names.map((name) => `${ASSETS}/${name}`));
+}
 
 /** Captures the page and encodes it as WebP with the browser's own encoder. */
 async function capture(page: Page, name: string) {
@@ -30,17 +36,14 @@ async function capture(page: Page, name: string) {
 
 async function populate(page: Page) {
   await page.goto("/");
-  await chooseImages(page, () => page.getByRole("button", { name: "Import render" }).click(), [
-    { name: "courtyard-dusk.png", kind: "render" },
+  await chooseAssets(page, () => page.getByRole("button", { name: "Import render" }).click(), [
+    "courtyard-dusk.jpg",
   ]);
   await page.getByRole("tab", { name: "Library" }).click();
-  await chooseImages(
+  await chooseAssets(
     page,
     () => page.getByRole("button", { name: "Import images" }).first().click(),
-    [
-      { name: "person-walking.png", kind: "person" },
-      { name: "plane-tree.png", kind: "tree" },
-    ],
+    ["person-walking.png", "plane-tree.png"],
   );
   await page.getByRole("button", { name: /plane-tree\.png/ }).dblclick();
   await page.getByLabel("X", { exact: true }).fill("1080");
@@ -76,10 +79,10 @@ test("documentation screenshots", async ({ page }) => {
   await capture(page, "compose");
 
   await page.keyboard.press("Control+2");
-  await chooseImages(
+  await chooseAssets(
     page,
     () => page.getByRole("button", { name: "Import drawing files" }).last().click(),
-    [{ name: "ground-floor-plan.png", kind: "plan" }],
+    ["ground-floor-plan.png"],
   );
   await page.getByLabel("Level").first().fill("Ground floor");
   await page.getByLabel("Level").first().press("Enter");
@@ -104,13 +107,13 @@ test("documentation screenshots", async ({ page }) => {
   await page.getByLabel("Text size").fill("14");
   await page.getByLabel("Text size").press("Enter");
   await page.keyboard.press("t");
-  from = at(0.21, 0.36);
+  from = at(0.35, 0.53);
   await page.mouse.click(from.x, from.y);
-  await page.getByRole("textbox", { name: "New text" }).fill("Living room");
+  await page.getByRole("textbox", { name: "New text" }).fill("Check door swing");
   await page.keyboard.press("Enter");
   await page.keyboard.press("l");
-  from = at(0.56, 0.42);
-  to = at(0.46, 0.5);
+  from = at(0.6, 0.41);
+  to = at(0.52, 0.5);
   await page.mouse.move(from.x, from.y);
   await page.mouse.down();
   await page.mouse.move(to.x, to.y, { steps: 6 });
@@ -148,6 +151,23 @@ test("documentation screenshots", async ({ page }) => {
   p = cell(0, 2);
   await page.mouse.click(p.x, p.y);
   await page.getByLabel("Content").selectOption("drawing");
+  await page.getByLabel("Columns").first().fill("3");
+  await page.getByLabel("Columns").first().press("Enter");
+  await page.getByLabel("Rows").first().fill("2");
+  await page.getByLabel("Rows").first().press("Enter");
+  // Project text bottom-right.
+  p = cell(3, 2);
+  await page.mouse.click(p.x, p.y);
+  await page.getByLabel("Content").selectOption("text");
+  await page
+    .getByLabel("Text", { exact: true })
+    .fill(
+      "Four flats around a shared courtyard.\n" +
+        "Pale brick above a timber ground floor,\n" +
+        "deep window reveals and planted edges.\n\n" +
+        "Ground floor plan 1:100",
+    );
+  await page.getByLabel("Text", { exact: true }).press("Control+Enter");
   await page.getByLabel("Columns").first().fill("3");
   await page.getByLabel("Columns").first().press("Enter");
   await page.getByLabel("Rows").first().fill("2");

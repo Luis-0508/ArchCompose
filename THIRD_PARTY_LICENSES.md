@@ -13,7 +13,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 
 | Component | Version | License | Source | License text |
 | --- | --- | --- | --- | --- |
-| @fontsource-variable/archivo | 5.3.0 | OFL-1.1 | https://github.com/fontsource/font-files.git | [LICENSE](#text-082affb06bbe) |
+| @fontsource-variable/archivo | 5.3.1 | OFL-1.1 | https://github.com/fontsource/font-files.git | [LICENSE](#text-082affb06bbe) |
 | @tauri-apps/api | 2.12.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git | [LICENSE-APACHE-2.0](#text-4bf96504d6e8), [LICENSE-MIT](#text-89ff9689dcf9), [LICENSE.spdx](#text-7c667b0cf986) |
 | @tauri-apps/plugin-dialog | 2.8.4 | MIT OR Apache-2.0 | https://github.com/tauri-apps/plugins-workspace | [LICENSE.spdx](#text-eb8a6c846304) |
 | react | 19.3.1 | MIT | https://github.com/react/react.git | [LICENSE](#text-cf9b17822d1f) |
@@ -300,7 +300,7 @@ contributes is in `THIRD_PARTY_NOTICES.md`.
 
 ### <a id="text-082affb06bbe"></a>LICENSE
 
-Used by: @fontsource-variable/archivo 5.3.0
+Used by: @fontsource-variable/archivo 5.3.1
 
 ```text
 Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo) Archivo-Italic[wdth,wght].ttf: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)

@@ -6,7 +6,7 @@
   },
   {
     "name": "@tauri-apps/api",
-    "version": "2.12.4",
+    "version": "2.13.0",
     "license": "Apache-2.0 OR MIT"
   },
   {

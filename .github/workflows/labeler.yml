@@ -1,9 +1,8 @@
 name: Pull request labels
 
-# pull_request_target runs with a write token, also for pull requests from forks. This
-# workflow never checks out or runs pull request code; it only reads the changed paths.
+# GitHub blocks pull_request_target on public repositories by default.
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - synchronize
@@ -16,6 +15,8 @@ permissions:
 
 jobs:
   label:
+    # Pull requests from forks get a read-only token and cannot be labeled.
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
